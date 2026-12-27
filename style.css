@@ -1,0 +1,727 @@
+/* CÀI ĐẶT CHUNG */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+a {
+    color: #2563eb;
+}
+
+button,
+input,
+textarea {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.section-alt {
+    background-color: #eaf0f8;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: #173b70;
+    font-size: 30px;
+    margin: 5px 0 10px;
+}
+
+.section-heading > p:last-child {
+    color: #64748b;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* HEADER VÀ MENU */
+.header {
+    background-color: #10294f;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-content {
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    color: #93c5fd;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.theme-button,
+.music-button,
+.menu-button {
+    border: 1px solid #64748b;
+    background: transparent;
+    color: white;
+    padding: 8px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.music-button {
+    border: 1px solid #64748b;
+    background: #1d4f91;
+    color: white;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.music-button:hover {
+    background: #2563eb;
+}
+
+.menu-button {
+    display: none;
+}
+
+.button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    border: 1px solid #2563eb;
+    border-radius: 6px;
+    padding: 11px 20px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #1d4ed8;
+}
+
+.button-small {
+    padding: 8px 13px;
+    font-size: 14px;
+}
+
+.button-outline {
+    color: #2563eb;
+    background-color: transparent;
+}
+
+.button-outline:hover {
+    color: white;
+}
+
+/* TRANG CHỦ */
+.hero {
+    background-color: #eaf0f8;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    color: #10294f;
+    font-size: 48px;
+    margin: 8px 0;
+}
+
+.hero-text h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.hero-text h2 span {
+    color: #2563eb;
+}
+
+.hero-description {
+    max-width: 600px;
+    color: #475569;
+    margin-bottom: 22px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.avatar {
+    width: 290px;
+    height: 290px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 7px solid white;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.18);
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center center;
+}
+
+/* GIỚI THIỆU */
+.about-layout,
+.skills-layout,
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.info-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.07);
+}
+
+.info-card h3 {
+    color: #173b70;
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.info-card ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* KỸ NĂNG */
+.skill-item {
+    margin-bottom: 20px;
+}
+
+.skill-title {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 7px;
+}
+
+.skill-title span:last-child {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.skill-track {
+    height: 9px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-level {
+    height: 100%;
+    background-color: #2563eb;
+    border-radius: 10px;
+}
+
+.level-70 { width: 70%; }
+.level-60 { width: 60%; }
+.level-55 { width: 55%; }
+.level-45 { width: 45%; }
+.level-35 { width: 35%; }
+
+.small-note {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* DỰ ÁN */
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.filter-button {
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    background-color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.filter-button.active,
+.filter-button:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.07);
+}
+
+.project-art {
+    height: 145px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.art-one { background-color: #2563eb; }
+.art-two { background-color: #0f766e; }
+.art-three { background-color: #6d4acb; }
+
+.project-body {
+    padding: 20px;
+}
+
+.project-type {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.project-body h3 {
+    color: #173b70;
+    margin: 5px 0 10px;
+}
+
+.project-body p {
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.text-button {
+    display: inline-block;
+    border: none;
+    background: none;
+    color: #2563eb;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px 12px 5px 0;
+}
+
+.project-link {
+    display: inline-block;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* HỘP CHI TIẾT DỰ ÁN */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 20;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background-color: white;
+    color: #1e293b;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.modal-content h2 {
+    color: #173b70;
+    margin-bottom: 15px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 8px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* HỌC VẤN */
+.timeline {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background-color: white;
+    border-left: 4px solid #2563eb;
+    border-radius: 6px;
+}
+
+.timeline-time {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.timeline-item h3 {
+    color: #173b70;
+    margin-bottom: 5px;
+}
+
+/* LIÊN HỆ VÀ FORM */
+.contact-form .form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    color: #1e293b;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.error {
+    display: block;
+    color: #dc2626;
+    min-height: 18px;
+    margin-top: 3px;
+}
+
+.form-result {
+    margin-top: 12px;
+    color: #15803d;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #10294f;
+    color: white;
+    text-align: center;
+    padding: 28px 0;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+.back-top {
+    display: inline-block;
+    color: white;
+    margin-top: 12px;
+}
+
+/* FOCUS: giúp người dùng nhìn thấy phần tử đang chọn */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* GIAO DIỆN TỐI */
+body.dark-mode {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+body.dark-mode .section-alt,
+body.dark-mode .hero {
+    background-color: #1f2937;
+}
+
+body.dark-mode .hero-text h1,
+body.dark-mode .section-heading h2,
+body.dark-mode .info-card h3,
+body.dark-mode .project-body h3,
+body.dark-mode .timeline-item h3 {
+    color: #bfdbfe;
+}
+
+body.dark-mode .info-card,
+body.dark-mode .project-card,
+body.dark-mode .timeline-item {
+    background-color: #273449;
+    color: #e5e7eb;
+}
+
+body.dark-mode .hero-description,
+body.dark-mode .section-heading > p:last-child {
+    color: #cbd5e1;
+}
+
+body.dark-mode .filter-button {
+    background-color: #273449;
+}
+
+body.dark-mode .filter-button.active,
+body.dark-mode .filter-button:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+body.dark-mode .modal-content {
+    background-color: #273449;
+    color: #e5e7eb;
+}
+
+body.dark-mode .modal-content h2 {
+    color: #bfdbfe;
+}
+
+/* MÀN HÌNH MÁY TÍNH BẢNG */
+@media (max-width: 900px) {
+    .header-content {
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+
+    .nav {
+        order: 4;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .project-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MÀN HÌNH ĐIỆN THOẠI */
+@media (max-width: 600px) {
+    .section {
+        padding: 55px 0;
+    }
+
+    .header-content {
+        flex-wrap: nowrap;
+        position: relative;
+    }
+
+    .menu-button {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background-color: #10294f;
+        padding: 15px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav.show {
+        display: flex;
+    }
+
+    .header-actions {
+        gap: 5px;
+    }
+
+    .music-button,
+    .theme-button {
+        padding: 7px 8px;
+        font-size: 13px;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .avatar {
+        width: 220px;
+        height: 220px;
+    }
+
+    .about-layout,
+    .skills-layout,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* HIEU UNG LA CAY ROI */
+.falling-leaves {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 9;
+}
+
+.falling-leaf {
+    position: absolute;
+    top: -40px;
+    display: block;
+    line-height: 1;
+    animation-name: leaf-fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    will-change: transform;
+}
+
+@keyframes leaf-fall {
+    0% { transform: translate3d(0, -40px, 0) rotate(0deg); }
+    50% { transform: translate3d(35px, 50vh, 0) rotate(180deg); }
+    100% { transform: translate3d(-25px, 110vh, 0) rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .falling-leaf { animation-duration: 18s !important; }
+}

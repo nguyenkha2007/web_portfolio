@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Website portfolio giới thiệu bản thân, kỹ năng và các bài tập dự án của Nguyễn Kha."
+    />
+    <title>Portfolio | Nguyễn Kha</title>
+    <link rel="icon" type="image/webp" href="logo.webp" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--logo, menu và các nút chức năng -->
+    <header class="header" id="dau-trang">
+      <div class="container header-content">
+        <a class="logo" href="#trang-chu" aria-label="Nguyễn Kha - Trang chủ"
+          ><img src="logo.webp" alt="Logo NK"
+        /></a>
+
+        <button
+          class="menu-button"
+          id="menuButton"
+          aria-label="Mở menu"
+          aria-expanded="false"
+        ></button>
+
+        <nav class="nav" id="mainNav">
+          <a href="#trang-chu">Trang chủ</a>
+          <a href="#gioi-thieu">Giới thiệu</a>
+          <a href="#ky-nang">Kỹ năng</a>
+          <a href="#du-an">Dự án</a>
+          <a href="#hoc-van">Học vấn</a>
+          <a href="#lien-he">Liên hệ</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-button" id="themeButton" type="button">
+            🌙
+          </button>
+          <button
+            class="music-button"
+            id="musicButton"
+            type="button"
+            aria-pressed="false"
+          >
+            🎵 Bật nhạc
+          </button>
+          <a class="button button-small" href="CV.pdf" target="_blank"
+            >Xem CV</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. TRANG CHỦ -->
+      <section class="hero section" id="trang-chu">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="eyebrow">XIN CHÀO, MÌNH LÀ</p>
+            <h1>Nguyễn Kha</h1>
+            <h2>
+              Sinh viên Công nghệ thông tin<br /><span>
+                >Định hướng Web Developer</span
+              >
+            </h2>
+            <p class="hero-description">
+              Mình đang học tập và từng bước tìm hiểu về thiết kế, xây dựng
+              website. Mình mong muốn rèn luyện kiến thức lập trình và tạo ra
+              những sản phẩm hữu ích.
+            </p>
+            <div class="hero-buttons">
+              <a class="button" href="#du-an">Xem dự án</a>
+              <a class="button button-outline" href="#lien-he">Liên hệ</a>
+            </div>
+          </div>
+
+          <div class="avatar">
+            <img src="avatar.webp" alt="Ảnh đại diện Nguyễn Kha" />
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. GIỚI THIỆU -->
+      <section class="section" id="gioi-thieu">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">TÌM HIỂU THÊM</p>
+            <h2>Giới thiệu bản thân</h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="about-text">
+              <p>
+                Mình là Nguyễn Kha, hiện đang là sinh viên ngành Công nghệ thông
+                tin tại Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng. Trong
+                quá trình học tập, mình được làm quen với lập trình, thiết kế
+                trang web và các kiến thức cơ bản về công nghệ thông tin.
+              </p>
+              <p>
+                Mình quan tâm đến việc xây dựng website bằng HTML, CSS và
+                JavaScript. Ngoài ra, mình cũng đang học Java và tìm hiểu cách
+                xây dựng chương trình quản lý đơn giản. Mình thích học hỏi kiến
+                thức mới, thực hành qua bài tập và sửa lỗi để hiểu rõ hơn cách
+                chương trình hoạt động.
+              </p>
+              <p>
+                Trong thời gian tới, mục tiêu của mình là củng cố nền tảng lập
+                trình, cải thiện kỹ năng xây dựng giao diện và từng bước phát
+                triển theo định hướng Web Developer.
+              </p>
+            </div>
+
+            <div class="info-card">
+              <h3>Thông tin học tập</h3>
+              <p><strong>Họ tên:</strong> Nguyễn Kha</p>
+              <p>
+                <strong>Trường:</strong> Đại học Sư phạm Kỹ thuật – Đại học Đà
+                Nẵng
+              </p>
+              <p><strong>Ngành:</strong> Công nghệ thông tin</p>
+              <p><strong>Định hướng:</strong> Web Developer</p>
+              <h3>Điểm mạnh</h3>
+              <ul>
+                <li>Có tinh thần học hỏi và tiếp thu kiến thức mới.</li>
+                <li>Kiên trì thực hành và tìm cách khắc phục lỗi.</li>
+              </ul>
+              <a class="button" href="CV.pdf" target="_blank">Mở CV (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. KỸ NĂNG: ít nhất 6 kỹ năng, chia 2 nhóm -->
+      <section class="section section-alt" id="ky-nang">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">NHỮNG GÌ MÌNH ĐANG HỌC</p>
+            <h2>Kỹ năng</h2>
+            <p>
+              Các kỹ năng dưới đây là mức tự đánh giá trong quá trình học tập.
+            </p>
+          </div>
+          <div class="skills-layout">
+            <article class="info-card">
+              <h3>Kỹ năng chuyên môn</h3>
+              <div class="skill-item">
+                <div class="skill-title">
+                  <span>HTML</span><span>Cơ bản</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-level level-70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-title">
+                  <span>CSS</span><span>Cơ bản</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-level level-60"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-title">
+                  <span>JavaScript</span><span>Đang học</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-level level-35"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-title">
+                  <span>Java</span><span>Cơ bản</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-level level-45"></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <h3>Kỹ năng bổ trợ</h3>
+              <div class="skill-item">
+                <div class="skill-title">
+                  <span>Làm việc nhóm</span><span>Đang rèn luyện</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-level level-60"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-title">
+                  <span>Quản lý thời gian</span><span>Đang rèn luyện</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-level level-55"></div>
+                </div>
+              </div>
+              <p class="small-note">
+                Thanh mức độ chỉ mang tính tự đánh giá, không phải kết quả kiểm
+                tra.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. DỰ ÁN: 3 bài tập học tập, không tự nhận là sản phẩm thương mại -->
+      <section class="section" id="du-an">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">SẢN PHẨM HỌC TẬP</p>
+            <h2>Dự án và bài thực hành</h2>
+            <p>
+              Đây là các bài tập thực hành trong quá trình học, được trình bày
+              đúng với mức độ thực hiện.
+            </p>
+          </div>
+
+          <div class="filter-buttons">
+            <button class="filter-button active" data-filter="all">
+              Tất cả
+            </button>
+            <button class="filter-button" data-filter="website">Website</button>
+            <button class="filter-button" data-filter="application">
+              Lập trình
+            </button>
+          </div>
+
+          <div class="project-list" id="projectList">
+            <article class="project-card" data-category="website">
+              <div class="project-art art-one">
+                <span>HTML</span><span>CSS</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">WEBSITE</p>
+                <h3>Website giới thiệu sản phẩm</h3>
+                <p>
+                  Thực hành tạo trang web hiển thị danh sách sản phẩm bằng HTML
+                  và CSS.
+                </p>
+                <p><strong>Công nghệ:</strong> HTML, CSS</p>
+                <p>
+                  <strong>Vai trò:</strong> Tự thực hiện bài tập giao diện và bố
+                  cục trang.
+                </p>
+                <button class="text-button detail-button" data-project="0">
+                  Xem chi tiết
+                </button>
+                <a class="project-link" href="#lien-he"
+                  >Liên hệ để xem bài thực hành</a
+                >
+              </div>
+            </article>
+
+            <article class="project-card" data-category="application">
+              <div class="project-art art-two">
+                <span>JAVA</span><span>CRUD</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">LẬP TRÌNH</p>
+                <h3>Bài tập quản lý bằng Java</h3>
+                <p>
+                  Thực hành sử dụng mảng, ArrayList và các thao tác thêm, sửa,
+                  xóa, hiển thị dữ liệu.
+                </p>
+                <p><strong>Công nghệ:</strong> Java</p>
+                <p>
+                  <strong>Vai trò:</strong> Viết chương trình và kiểm tra các
+                  chức năng cơ bản.
+                </p>
+                <button class="text-button detail-button" data-project="1">
+                  Xem chi tiết
+                </button>
+                <a
+                  class="project-link"
+                  href="https://github.com/nguyenkha2007"
+                  target="_blank"
+                  >Mã nguồn GitHub</a
+                >
+              </div>
+            </article>
+
+            <article class="project-card" data-category="application">
+              <div class="project-art art-three">
+                <span>QUẢN LÝ</span><span>THƯ VIỆN</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">LẬP TRÌNH ỨNG DỤNG</p>
+                <h3>Chương trình quản lý thư viện</h3>
+                <p>
+                  Bài tập học phần về quản lý sách và các thông tin liên quan
+                  trong thư viện.
+                </p>
+                <p><strong>Công nghệ:</strong> Java</p>
+                <p>
+                  <strong>Vai trò:</strong> Thực hành xây dựng các lớp và chức
+                  năng theo yêu cầu bài học.
+                </p>
+                <button class="text-button detail-button" data-project="2">
+                  Xem chi tiết
+                </button>
+                <a
+                  class="project-link"
+                  href="https://github.com/nguyenkha2007/QuanLyThuVien"
+                  target="_blank"
+                  >Mã nguồn GitHub</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hộp chi tiết dự án được JavaScript cập nhật -->
+      <div class="modal" id="projectModal" aria-hidden="true">
+        <div class="modal-content">
+          <button class="modal-close" id="closeModal" aria-label="Đóng">
+            ×
+          </button>
+          <h2 id="modalTitle">Chi tiết dự án</h2>
+          <div id="modalDescription"></div>
+        </div>
+      </div>
+
+      <!-- 5. HỌC VẤN VÀ HOẠT ĐỘNG: các mốc học tập, không thêm chứng chỉ giả -->
+      <section class="section section-alt" id="hoc-van">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">QUÁ TRÌNH HỌC TẬP</p>
+            <h2>Học vấn và hoạt động</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <p class="timeline-time">2025 – Hiện tại</p>
+              <div>
+                <h3>Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng</h3>
+                <p>
+                  Học ngành Công nghệ thông tin, làm quen với kiến thức nền tảng
+                  về lập trình và máy tính.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <p class="timeline-time">Trong quá trình học</p>
+              <div>
+                <h3>Thực hành HTML và CSS</h3>
+                <p>
+                  Thực hiện bài tập xây dựng cấu trúc và giao diện website cơ
+                  bản.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <p class="timeline-time">Trong quá trình học</p>
+              <div>
+                <h3>Thực hành lập trình Java</h3>
+                <p>
+                  Làm bài tập về mảng, ArrayList, lớp, kế thừa và chương trình
+                  quản lý thư viện.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. LIÊN HỆ -->
+      <section class="section" id="lien-he">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">KẾT NỐI VỚI MÌNH</p>
+            <h2>Liên hệ</h2>
+            <p>
+              Bạn có thể tham khảo hồ sơ hoặc gửi nội dung qua biểu mẫu bên
+              dưới.
+            </p>
+          </div>
+
+          <div class="contact-layout">
+            <div class="info-card contact-info">
+              <h3>Thông tin liên hệ</h3>
+              <p>
+                <strong>Email:</strong>
+                <a href="mailto:khasiudz2007@gmail.com"
+                  >khasiudz2007@gmail.com</a
+                >
+              </p>
+              <p>
+                <strong>Facebook:</strong>
+                <a href="https://www.facebook.com/ngkhaz.0210" target="_blank"
+                  >Ng Kha</a
+                >
+              </p>
+              <p>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/nguyenkha2007" target="_blank"
+                  >Kho mã nguồn học tập</a
+                >
+              </p>
+            </div>
+            <form class="info-card contact-form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">Họ và tên</label>
+                <input type="text" id="name" placeholder="Nhập họ và tên" />
+                <small class="error" id="nameError"></small>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="text" id="email" placeholder="example@gmail.com" />
+                <small class="error" id="emailError"></small>
+              </div>
+              <div class="form-group">
+                <label for="subject">Chủ đề</label>
+                <input type="text" id="subject" placeholder="Nhập chủ đề" />
+                <small class="error" id="subjectError"></small>
+              </div>
+              <div class="form-group">
+                <label for="message">Nội dung</label>
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Nhập nội dung liên hệ"
+                ></textarea>
+                <small class="error" id="messageError"></small>
+              </div>
+              <button class="button" type="submit">Gửi thông tin</button>
+              <p class="form-result" id="formResult" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p id="footerAuthor"></p>
+        <p id="footerText"></p>
+        <p id="disclaimer">
+          Website phục vụ mục đích giới thiệu bản thân và học tập.
+        </p>
+        <a href="#dau-trang" class="back-top">↑ Về đầu trang</a>
+      </div>
+    </footer>
+
+    <audio id="backgroundMusic" src="nhacweb.mp3" loop preload="none"></audio>
+    <div class="falling-leaves" id="fallingLeaves" aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
